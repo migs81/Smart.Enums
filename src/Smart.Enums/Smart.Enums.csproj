@@ -5,9 +5,18 @@
 		<Nullable>enable</Nullable>
 		<LangVersion>default</LangVersion>
 		<RootNamespace>Smart.Enums</RootNamespace>
-		<AssemblyVersion>1.0.0.0</AssemblyVersion>
-		<FileVersion>1.0.0.0</FileVersion>
 		<Version>1.0.1</Version>
+
+		<PackageId>Smart.Enums</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Migs81</Authors>
+		<Description>A C# library for extending enums with custom metadata properties.</Description>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com/migs81/Smart.Enums</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/migs81/Smart.Enums</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>enums;attributes;library</PackageTags>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
 	</PropertyGroup>
 
 	<ItemGroup>
